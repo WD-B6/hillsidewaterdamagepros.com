@@ -1,0 +1,2 @@
+# Intentionally empty of rules. Cloudflare Pages serves directory style URLs with trailing slashes.
+# Add redirects here only if a URL changes after launch.
